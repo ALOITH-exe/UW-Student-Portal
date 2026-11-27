@@ -1,0 +1,21 @@
+{
+  "name": "uw-student-portal-lab07",
+  "version": "1.0.0",
+  "description": "Lab 07 – server-side RBAC and access control",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:vuln": "node server-vuln.js",
+    "test": "jest --runInBand",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "eslint-plugin-security": "^2.1.1",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
